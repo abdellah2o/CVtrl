@@ -4,7 +4,7 @@ Marre de devoir **Ctrl+C** **Ctrl+V** des caractères spéciaux non-présents su
 
 ---
 
-Application réalisée à l'aide de React Native + Expo. Codée à l'aide de l'IA pour que je puisse me familiariser avec le développement et le déploiement d'applications front-end sans devoir passer des heures sur les documentations en ligne.
+Application réalisée à l'aide de React Native + Expo. Codée à l'aide de l'IA pour que je puisse me familiariser avec le build et le déploiement d'applications mobile sans devoir passer du temps sur la partie développement.
 
 ### Démarrer
 
